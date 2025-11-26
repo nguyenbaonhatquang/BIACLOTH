@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>BIACLOTH - Shop (Prototype)</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <div class="logo">BIACLOTH</div>
+        <nav class="main-nav">
+          <a href="#">ÁO | TOP</a>
+          <a href="#">Quần | Pants</a>
+          <a href="#">Phụ kiện</a>
+          <a href="#">Cửa hàng</a>
+          <a href="#">Kiểm tra đơn hàng</a>
+        </nav>
+      </div>
+
+      <div class="header-actions">
+        <input id="search" class="search" placeholder="Tìm kiếm sản phẩm..." />
+        <button id="cartBtn" class="cart-btn">Giỏ hàng <span id="cartCount">0</span></button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="banner">
+      <!-- dùng ảnh mẫu -->
+      <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?q=80&w=1600&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="banner">
+    </section>
+
+    <div class="breadcrumb">Trang chủ / <strong>ÁO</strong></div>
+
+    <div class="title-row">
+      <h1>ÁO</h1>
+      <select id="sort" class="sort">
+        <option value="">Sắp xếp</option>
+        <option value="price-asc">Giá: thấp → cao</option>
+        <option value="price-desc">Giá: cao → thấp</option>
+      </select>
+    </div>
+
+    <div class="filters">
+      <button class="filter-btn">BỘ LỌC</button>
+      <select id="filterPrice"><option value="">Lọc giá</option></select>
+      <select id="filterColor"><option value="">Màu sắc</option></select>
+      <select id="filterSize"><option value="">Kích thước</option></select>
+    </div>
+
+    <section id="products" class="products-grid"></section>
+
+    <div class="pagination" id="pagination"></div>
+  </main>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
